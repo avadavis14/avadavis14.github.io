@@ -7,3 +7,6 @@ Lab*.ipynb
 lab*.ipynb
 # MyST build outputs
 _build
+# exclude Lab and lecture folders
+Lectures/
+Labs/
